@@ -1,0 +1,450 @@
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #5146e5;
+    --primary-dark: #3930b5;
+    --navy: #101a38;
+    --text: #20243a;
+    --muted: #777f94;
+    --background: #f4f6fc;
+    --white: #ffffff;
+    --border: #e3e6ef;
+    --success: #159b69;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   2. LOGIN LAYOUT
+===================================== */
+
+.auth-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    background: white;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero-section {
+    background: linear-gradient(
+        145deg,
+        #101a38,
+        #252b65,
+        #5146e5
+    );
+
+    color: white;
+    padding: 45px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    background: white;
+    color: var(--primary);
+    border-radius: 12px;
+    font-size: 26px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.eyebrow {
+    color: #c5c1ff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero-content p {
+    color: #d5d7ed;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-features {
+    margin-top: 35px;
+    display: grid;
+    gap: 17px;
+    color: #f0efff;
+    font-size: 14px;
+}
+
+.hero-footer {
+    font-size: 12px;
+    color: #c5c8e3;
+}
+
+
+/* =====================================
+   4. FORM SECTION
+===================================== */
+
+.form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 30px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 430px;
+}
+
+.auth-form h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: var(--navy);
+}
+
+.form-label {
+    color: var(--primary);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.form-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+
+/* =====================================
+   5. INPUT FIELDS
+===================================== */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    background: #fafbff;
+    color: var(--text);
+    transition: 0.25s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(81,70,229,0.10);
+}
+
+.form-group input::placeholder {
+    color: #a2a8b8;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   6. BUTTONS
+===================================== */
+
+.primary-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 27px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.text-btn {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.text-btn:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =====================================
+   7. DASHBOARD NAVIGATION
+===================================== */
+
+.dashboard-page {
+    min-height: 100vh;
+    background: var(--background);
+}
+
+.dashboard-nav {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+
+.logout-btn {
+    width: auto;
+    padding: 12px 22px;
+    margin: 0;
+}
+
+
+/* =====================================
+   8. DASHBOARD CONTENT
+===================================== */
+
+.dashboard-content {
+    width: 90%;
+    max-width: 1000px;
+    margin: 65px auto;
+}
+
+.dashboard-content h1 {
+    color: var(--navy);
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.dashboard-content p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.04);
+}
+
+.dashboard-card h2 {
+    margin-bottom: 15px;
+    color: var(--navy);
+}
+
+.dashboard-card p {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-card strong {
+    color: var(--text);
+}
+
+
+/* =====================================
+   9. WELCOME DASHBOARD
+===================================== */
+
+.welcome-container {
+    min-height: 100vh;
+    padding: 25px;
+    background: linear-gradient(
+        135deg,
+        #101a38,
+        #5146e5
+    );
+}
+
+.welcome-card {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 45px 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+}
+
+.welcome-icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    background: #e5f8ef;
+    color: var(--success);
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.welcome-card h1 {
+    color: var(--navy);
+    margin: 15px 0;
+}
+
+.welcome-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 800px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section {
+        min-height: 300px;
+        padding: 30px 7%;
+    }
+
+    .hero-content {
+        margin: 40px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .form-section {
+        padding: 45px 25px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-card {
+        margin: 25px auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        min-height: 260px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .auth-form h2 {
+        font-size: 27px;
+    }
+
+    .dashboard-nav {
+        padding: 18px 5%;
+    }
+
+    .dashboard-content {
+        margin: 35px auto;
+    }
+
+    .welcome-card {
+    
+     padding: 30px 22px;
+body {
+    background: #f4f6fc !important;
+
+    }
+}
