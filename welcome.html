@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome | MyAccount Dashboard</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="Script.js" defer></script>
+
+</head>
+
+<body data-page="welcome" class="welcome-container">
+
+    <main class="welcome-card">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <span>MyAccount</span>
+        </div>
+
+        <div class="welcome-icon">✓</div>
+
+        <span class="form-label">PERSONAL DASHBOARD</span>
+
+        <h1>
+            Welcome, <span data-user-name>User</span>!
+        </h1>
+
+        <p>
+            You have successfully accessed your account.
+            We are happy to have you on our platform.
+        </p>
+
+
+        <section class="dashboard-card">
+
+            <h2>Your Account Information</h2>
+
+            <p>
+                <strong>Full Name:</strong>
+                <span data-user-name>User</span>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <span data-user-email>Email</span>
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                Active
+            </p>
+
+        </section>
+
+
+        <button
+            type="button"
+            id="openDashboard"
+            class="primary-btn"
+        >
+            Open Full Dashboard →
+        </button>
+
+
+        <button
+            type="button"
+            id="logoutButton"
+            class="primary-btn"
+            style="background:#e54848;"
+        >
+            Logout
+        </button>
+
+    </main>
+
+</body>
+</html>
