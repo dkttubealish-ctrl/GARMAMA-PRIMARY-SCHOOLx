@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Full Dashboard | MyAccount</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="Script.js" defer></script>
+
+</head>
+
+<body data-page="dashboard" class="dashboard-page">
+
+    <nav class="dashboard-nav">
+
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <span>MyAccount</span>
+        </div>
+
+        <button
+            type="button"
+            id="logoutButton"
+            class="primary-btn logout-btn"
+        >
+            Logout
+        </button>
+
+    </nav>
+
+
+    <main class="dashboard-content">
+
+        <span class="form-label">YOUR PERSONAL SPACE</span>
+
+        <h1>
+            Hello, <span data-user-name>User</span>!
+        </h1>
+
+        <p>
+            Welcome to your full dashboard.
+            Manage your account and explore your platform.
+        </p>
+
+
+        <div class="dashboard-grid">
+
+            <section class="dashboard-card">
+
+                <h2>My Profile</h2>
+
+                <p>
+                    <strong>Name:</strong>
+                    <span data-user-name>User</span>
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <span data-user-email>Email</span>
+                </p>
+
+            </section>
+
+
+            <section class="dashboard-card">
+
+                <h2>Account Status</h2>
+
+                <p>
+                    <strong>Status:</strong> Active
+                </p>
+
+                <p>
+                    Your account session is active.
+                </p>
+
+            </section>
+
+
+            <section class="dashboard-card">
+
+                <h2>My Activities</h2>
+
+                <p>
+                    Your future activities and services
+                    will appear here.
+                </p>
+
+            </section>
+
+
+            <section class="dashboard-card">
+
+                <h2>Account Management</h2>
+
+                <p>
+                    You can expand this section with profile
+                    settings and additional features.
+                </p>
+
+            </section>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="primary-btn"
+            style="max-width:250px;"
+            onclick="window.location.href='welcome.html'"
+        >
+            ← Back to Welcome
+        </button>
+
+    </main>
+
+</body>
+
+</html>
