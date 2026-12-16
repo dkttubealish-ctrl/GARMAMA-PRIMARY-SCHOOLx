@@ -441,6 +441,10 @@ body {
     }
 
     .welcome-card {
-        padding: 30px 22px;
+    
+     padding: 30px 22px;
+body {
+    background: #f4f6fc !important;
+
     }
 }
